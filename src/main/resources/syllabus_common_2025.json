@@ -1,0 +1,779 @@
+[
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30381000",
+    "name": "SDGs入門",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155331.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30225900",
+    "name": "社会ニーズ調査法",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155579.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30240900",
+    "name": "ソーシャル・イノベーション",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155753.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30085400",
+    "name": "文章論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150233.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30165100",
+    "name": "科学技術史",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155491.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30370100",
+    "name": "科学技術と社会",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155382.html?y=2025&g=900"
+  },
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30779000",
+    "name": "SIT Buddy",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155656.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30120900",
+    "name": "行政学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155835.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30120800",
+    "name": "政治学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155659.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30145000",
+    "name": "社会福祉論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155490.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30125090",
+    "name": "日本国憲法",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155551.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30170500",
+    "name": "経済学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155379.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30175400",
+    "name": "経済学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155380.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30250600",
+    "name": "意思決定論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155581.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30130900",
+    "name": "経営戦略論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155611.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30140800",
+    "name": "マーケティング論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155610.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30270400",
+    "name": "先端技術とビジネス",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155352.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30270500",
+    "name": "知的財産入門",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155353.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30185300",
+    "name": "社会学概論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155381.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30730700",
+    "name": "教育社会学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155583.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30380000",
+    "name": "SDGsとサステイナビリティ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150441.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30381800",
+    "name": "人間と自然環境",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155383.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30382000",
+    "name": "クリエイティブ産業論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155332.html?y=2025&g=900"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30383000",
+    "name": "サイバーセキュリティと社会",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155329.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30010300",
+    "name": "哲学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155377.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30020200",
+    "name": "哲学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155378.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30070700",
+    "name": "倫理学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155488.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30075600",
+    "name": "生命倫理概論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155489.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30051000",
+    "name": "世界史Ａ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155633.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30061000",
+    "name": "世界史Ｂ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155624.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30210500",
+    "name": "国際デザイン史",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155653.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30035400",
+    "name": "認知心理学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155486.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30045500",
+    "name": "組織心理学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155487.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30720800",
+    "name": "教育心理学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155766.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30750600",
+    "name": "教育の近現代史",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155747.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30710900",
+    "name": "教育原論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155582.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "Z3260300",
+    "name": "教育課程論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155773.html?y=2025&g=900"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "Z3026800",
+    "name": "教育相談論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155818.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30641500",
+    "name": "体育実技（フライングディスク）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155492.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30642400",
+    "name": "体育実技（テニス）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155493.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30644200",
+    "name": "体育実技（卓球）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155494.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30645100",
+    "name": "体育実技（バドミントン）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155495.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30646000",
+    "name": "体育実技（ソフトボール）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155496.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30647900",
+    "name": "体育実技（バレーボール）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155497.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30648800",
+    "name": "体育実技（バスケットボール）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155498.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30649700",
+    "name": "体育実技（ゴルフI）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155550.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30649701",
+    "name": "体育実技（ゴルフII）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155598.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30650601",
+    "name": "体育実技（スキー）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155599.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30660000",
+    "name": "体育実技（フットサル）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155602.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30622000",
+    "name": "体育実技（軟式野球）",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150421.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30611800",
+    "name": "からだの仕組みと運動",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155794.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30611900",
+    "name": "身体運動のメカニズム",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155605.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30620000",
+    "name": "健康科学論Ａ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155606.html?y=2025&g=900"
+  },
+  {
+    "category": "保健・体育系科目",
+    "code": "30621000",
+    "name": "健康科学論Ｂ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155607.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30410600",
+    "name": "English Basic Skills I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155636.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30420600",
+    "name": "English Basic Skills II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155626.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30410700",
+    "name": "English Advanced Skills I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155627.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30420700",
+    "name": "English Advanced Skills II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155628.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30410800",
+    "name": "English Remedial Course I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155629.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30420800",
+    "name": "English Remedial Course II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150465.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30410900",
+    "name": "Basic English for Science and Technology I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155630.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30420900",
+    "name": "Basic English for Science and Technology II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155638.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30430900",
+    "name": "Advanced English for Science and Technology I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155793.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30440900",
+    "name": "Advanced English for Science and Technology II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155798.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30520000",
+    "name": "理工系英語プレゼンテーション",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155639.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30530000",
+    "name": "語学検定対策講座",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155640.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30501000",
+    "name": "海外英語研修I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155631.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30511000",
+    "name": "海外英語研修II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155641.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30500500",
+    "name": "海外短期英語研修I",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155795.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30510500",
+    "name": "海外短期英語研修II",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155796.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30500300",
+    "name": "学外英語検定I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155384.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30515100",
+    "name": "学外英語検定II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155801.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30510200",
+    "name": "ドイツ語I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150120.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30520100",
+    "name": "ドイツ語II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150793.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30571400",
+    "name": "中国語I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150396.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30572200",
+    "name": "中国語II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150397.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30581300",
+    "name": "韓国語（朝鮮語）I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150121.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30582100",
+    "name": "韓国語（朝鮮語）II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150122.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30591200",
+    "name": "フランス語I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150243.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30592000",
+    "name": "フランス語II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150244.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30602900",
+    "name": "スペイン語II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/152371.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30601100",
+    "name": "スペイン語I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/152338.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3041700",
+    "name": "教職論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155591.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3027000",
+    "name": "人間関係論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155821.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3060900",
+    "name": "特別支援教育論",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155834.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3025000",
+    "name": "生徒・進路指導論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155590.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3011300",
+    "name": "教育の方法及び技術",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155832.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3011400",
+    "name": "教育におけるICT活用",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155833.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3060700",
+    "name": "道徳の理論及び指導法",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155767.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3060800",
+    "name": "総合的な学習の時間の指導法",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155752.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3045800",
+    "name": "特別活動の指導法",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155751.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3182900",
+    "name": "事前・事後指導",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155807.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3183700",
+    "name": "教育実習１",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155808.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3184600",
+    "name": "教育実習２",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155809.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3780000",
+    "name": "教職実践演習（中・高）",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155600.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3185000",
+    "name": "教職インターンシップ１",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155950.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3186000",
+    "name": "教職インターンシップ２",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155814.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3480900",
+    "name": "データベース",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155419.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3460100",
+    "name": "ソフトウェア設計論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155416.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3470000",
+    "name": "オペレーティングシステム",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155418.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3710100",
+    "name": "情報理論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155684.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3610100",
+    "name": "情報通信基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155406.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "Z3421900",
+    "name": "メディア処理基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155481.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30251000",
+    "name": "芝浦工業大学通論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155775.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "10017003",
+    "name": "ダイバーシティ入門",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155779.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30251100",
+    "name": "アントレプレナーシップ入門",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155765.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30251130",
+    "name": "消費者行動論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155776.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30251140",
+    "name": "マーケティング概論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155777.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30251150",
+    "name": "デジタルプレゼンテーション",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155778.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30252100",
+    "name": "アントレプレナーシップ応用",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155780.html?y=2025&g=900"
+  },
+  {
+    "category": "-",
+    "code": "30777000",
+    "name": "Japanese LanguageII",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150914.html?y=2025&g=900"
+  }
+]

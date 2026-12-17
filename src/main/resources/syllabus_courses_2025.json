@@ -1,0 +1,639 @@
+[
+  {
+    "category": "エンジニアリテラシー科目",
+    "code": "30250100",
+    "name": "統計学基礎",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155336.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "社会科学系科目",
+    "code": "30115000",
+    "name": "情報社会と法",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155552.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "人文科学系科目",
+    "code": "30205000",
+    "name": "技術者と倫理",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155482.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1310000",
+    "name": "微分積分I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155697.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1320900",
+    "name": "微分積分II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155701.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1410800",
+    "name": "線形代数I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155705.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1420700",
+    "name": "線形代数II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155709.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1450400",
+    "name": "微分方程式",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155713.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1430600",
+    "name": "ベクトル解析",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155717.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1610300",
+    "name": "力学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155729.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1620200",
+    "name": "力学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155733.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1510500",
+    "name": "波動・熱力学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155737.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1530300",
+    "name": "生物学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155724.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1540200",
+    "name": "生物学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155512.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1550100",
+    "name": "化学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155725.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1560000",
+    "name": "化学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150125.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1710500",
+    "name": "現代物理学概論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155643.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1520400",
+    "name": "電磁気学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155739.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2810800",
+    "name": "情報処理I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155745.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2830600",
+    "name": "情報処理演習I",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155742.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2820700",
+    "name": "情報処理II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155689.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2840500",
+    "name": "情報処理演習II",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155693.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2610200",
+    "name": "システム工学Ａ（システム計画方法論）",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155391.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2660700",
+    "name": "システム工学演習Ａ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155394.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2605300",
+    "name": "システム工学Ｂ（数理計画法）",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155390.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2650800",
+    "name": "システム工学演習Ｂ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155393.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2620100",
+    "name": "システム工学Ｃ（データサイエンス）",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155392.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2665000",
+    "name": "システム工学演習Ｃ",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155480.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2600400",
+    "name": "未来を創る１",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155563.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2601400",
+    "name": "未来を創る２",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155849.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2675100",
+    "name": "データサイエンスリテラシー",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155842.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2900000",
+    "name": "Advanced Systems Science and Engineering",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155337.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2675200",
+    "name": "AI基礎",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155839.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V3024070",
+    "name": "システム理工学入門",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2025/sys/150773.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2860100",
+    "name": "データサイエンス（応用）",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155601.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1620300",
+    "name": "システム科学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155792.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2260600",
+    "name": "信頼性工学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155388.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V2270500",
+    "name": "人間工学",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155389.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0010700",
+    "name": "基礎数理セミナー",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155553.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0640300",
+    "name": "数学基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155613.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0010800",
+    "name": "Practical English in Mathematical Sciences",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155359.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0180002",
+    "name": "国際数理科学実習I",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155678.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0180003",
+    "name": "国際数理科学実習II",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155800.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410800",
+    "name": "Topics in Pure and Applied Mathematics",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155364.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0190001",
+    "name": "数理科学特論Ａ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155360.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0190002",
+    "name": "数理科学特論Ｂ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155361.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0190003",
+    "name": "数理科学特論Ｃ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155362.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0190004",
+    "name": "数理科学特論Ｄ",
+    "credits": 1,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155363.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0050800",
+    "name": "数理科学セミナー",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155554.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3080500",
+    "name": "数学科指導法１",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155592.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3082100",
+    "name": "数学科指導法２",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155593.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3072000",
+    "name": "情報科指導法１",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155769.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3073900",
+    "name": "情報科指導法２",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155770.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0911100",
+    "name": "総合研究I（竹内慎吾 石渡哲哉 井戸川知之 榎本裕子 尾崎克久 亀子正喜 サイキセイ 鈴木達夫 福田亜希子 清水健一 田中友佳子 中津智則 田森宥好）",
+    "credits": 4,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155858.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0911200",
+    "name": "総合研究II（竹内慎吾 石渡哲哉 井戸川知之 榎本裕子 尾崎克久 亀子正喜 サイキセイ 鈴木達夫 福田亜希子 清水健一 田中友佳子 中津智則 田森宥好）",
+    "credits": 4,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155859.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0130500",
+    "name": "代数学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155555.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0135400",
+    "name": "代数学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155556.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0140300",
+    "name": "代数学III",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155557.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0140400",
+    "name": "Introduction to Applied Algebra",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155356.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0220100",
+    "name": "幾何学I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155558.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0225000",
+    "name": "幾何学II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155559.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0226000",
+    "name": "幾何学III",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155365.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0180001",
+    "name": "Introduction to Advanced Mathematics",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155370.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0310700",
+    "name": "解析基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155560.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1435500",
+    "name": "複素解析",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155721.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410400",
+    "name": "Calculus with Differential Equations",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155660.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410600",
+    "name": "Linear Space and Vector Calculus",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155658.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0326000",
+    "name": "関数方程式論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155357.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0340300",
+    "name": "関数解析I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155562.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0330400",
+    "name": "関数解析II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155561.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0460500",
+    "name": "数理計画法",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155569.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0440700",
+    "name": "現象の数理",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155567.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0420000",
+    "name": "数値解析I",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155565.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0425900",
+    "name": "数値解析II",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155566.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410100",
+    "name": "測度と積分",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155564.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0640500",
+    "name": "制御理論基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155614.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410700",
+    "name": "Advanced Control Theory",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155675.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0450600",
+    "name": "シミュレーション",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155568.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0410300",
+    "name": "Topics in Numerical Analysis",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155651.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0510300",
+    "name": "データ構造とアルゴリズム",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155571.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0520000",
+    "name": "計算理論基礎",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155815.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0520100",
+    "name": "Theory of Computation",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155573.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0515200",
+    "name": "Javaプログラミング",
+    "credits": 3,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155572.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0545900",
+    "name": "記号処理",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155358.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0550700",
+    "name": "計算機代数",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155574.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V1460300",
+    "name": "確率統計",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155723.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0620500",
+    "name": "多変量解析",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155576.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0640200",
+    "name": "金融・保険数理",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155577.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "V0610600",
+    "name": "確率統計学特論",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155575.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3085400",
+    "name": "数学科指導法３",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155594.html?y=2025&g=V00&c=A"
+  },
+  {
+    "category": "-",
+    "code": "Z3086200",
+    "name": "数学科指導法４",
+    "credits": 2,
+    "url": "https://syllabus.sic.shibaura-it.ac.jp/syllabus/2026/sys/155595.html?y=2025&g=V00&c=A"
+  }
+]
